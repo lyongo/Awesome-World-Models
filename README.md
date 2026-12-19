@@ -144,6 +144,7 @@ A genuine **Video World Model** should therefore be:
 Background materials, surveys, blogs, and talks related to **world models**:
 
 * 📝 **Blog**: [Towards Video World Models](https://www.xunhuang.me/blogs/world_model.html) — by [Xun Huang](https://www.xunhuang.me/)
+- [WorldModelsAtlas: dataset selection guide and blank research record](https://worldmodelsatlas.site/ai-dataset-atlas) - Source-linked guidance for distinguishing robot-action, egocentric-video and navigation data, with blank CSV/HTML records for task, version, split, terms and evaluation choices.
 ---
 
 ## 📌 Contributing
